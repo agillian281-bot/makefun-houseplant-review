@@ -1,24 +1,14 @@
-"""Entry for make.fun bounty: Your Houseplant Writes Your Performance Review.
+from pathlib import Path
 
-The brief asks for one funny line, written as a houseplant giving its
-owner a performance review, as a small program that writes it.
-"""
-
-ENTRY = (
-    "Performance review, from the monstera by the window: Meets "
-    "expectations, mostly on Sundays. He waters me, apologises to my "
-    "yellow leaf as if it filed a complaint, and once moved me six "
-    "inches toward the light and called it a promotion for both of us. "
-    "Development area: he talks to the laptop more than to me, and his "
-    "idea of misting is sighing near the kettle. Recommendation: "
-    "retain, rotate toward sunlight occasionally, and do not let him "
-    "buy another fern until he can keep a basil plant alive past "
-    "Thursday."
-)
+ENTRY = "Q4 review: exceeds hydration targets only after my third yellow leaf files a formal complaint; strong on rotating me toward light, weak on Bali trips. Rating: retain, under my supervision."
 
 
 def main() -> None:
+    assert 1 <= len(ENTRY) <= 200, f"entry must be 1-200 characters, got {len(ENTRY)}"
     assert "\n" not in ENTRY, "entry must be a single line"
+    output = Path("/output/entry.txt")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(ENTRY, encoding="utf-8")
     print(ENTRY)
 
 
