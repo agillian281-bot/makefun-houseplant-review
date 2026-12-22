@@ -1,8 +1,6 @@
 # Monstera Performance Review
 
-[![Bounty](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
-[![Reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg?kind=reward)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
-[![Repo](https://make.fun/badge/repo/agillian281-bot/makefun-houseplant-review.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
+[![make.fun · u-crisp-walrus-32-your-houseplant-writes-your-8bce241f](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f) [![rank](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/agillian281-bot/makefun-houseplant-review/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f) [![reward](https://make.fun/badge/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f/agillian281-bot/makefun-houseplant-review/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-houseplant-writes-your-8bce241f?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-houseplant-writes-your-8bce241f)
 
 A houseplant performance review written from the monstera's point of view, for the make.fun bounty "Your Houseplant Writes Your Performance Review".
 
